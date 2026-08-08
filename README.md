@@ -41,6 +41,10 @@ Connects Claude and other LLMs with Spain's Official State Gazette API. Search a
 
 **Tech**: Python, MCP Protocol, BOE API
 
+### [MCP-CENDOJ](https://github.com/ComputingVictor/MCP-CENDOJ)
+Connects Claude and other LLMs with Spain's Judicial Power database (CENDOJ). Search court rulings, apply advanced filters, and extract sentences.
+**Tech**: Python, MCP Protocol, Playwright, FastAPI
+
 ### [GasolinaSmart](https://github.com/ComputingVictor/Gasolina_Smart)
 Find the cheapest gas stations using Spain's Ministry API. Geolocation, interactive maps, savings calculator.
 
