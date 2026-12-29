@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-**3+ years building ML solutions** that drive real impact: from **fraud detection** in fintech to **pricing optimization** in insurance.
+**5+ years building ML solutions** that drive real impact: from **fraud detection** in fintech to **pricing optimization** in insurance.
 
 At **Allianz Spain**, I automate executive reporting with **LLMs**, optimize motor pricing with **ML**, and lead the **SAS → Azure** migration. Previously at Small World, I reduced manual work by **70%** automating multi-country financial processes.
 
